@@ -10,13 +10,11 @@
 [![My Skills](https://skillicons.dev/icons?i=js&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=ts&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=react&perline=1)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=angular&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=spring&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=dotnet&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=nodejs&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=express&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=mysql&perline=1)](https://skillicons.dev)
 [![My Skills](https://skillicons.dev/icons?i=docker&perline=1)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=azure&perline=1)](https://skillicons.dev)
 
 </p>
