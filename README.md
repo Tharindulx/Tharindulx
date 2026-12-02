@@ -1,33 +1,10 @@
 
 <h1 align="center">Hi 👋, I'm Tharindu Lakshan</h1>
 
-<p align="center">
-  Passionate about Technology & Software Development
-</p>
+<h3 align="left">Languages and Tools:</h3>
 
----
+<p align="left">
 
-## 👨‍💻 About Me
+[![My Skills](https://skillicons.dev/icons?i=java,cs,js,ts,react,angular,spring,dotnet,nodejs,express,mysql,docker,azure&perline=7)](https://skillicons.dev)
 
-- 💻 Passionate about software development
-- 🌱 Always learning new technologies
-- 🚀 Interested in building real-world applications
-- 🎯 Focused on improving my technical skills
-
----
-
-## 🛠️ Languages & Technologies
-
-### Programming Languages
-
-[![Programming Languages](https://skillicons.dev/icons?i=js,python,c)](https://skillicons.dev)
-
-### Web Development
-
-[![Web Development](https://skillicons.dev/icons?i=html,css)](https://skillicons.dev)
-
----
-
-<p align="center">
-  Thanks for visiting my profile! ❤️
 </p>
