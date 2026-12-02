@@ -1,6 +1,8 @@
 
 <h1 align="center">Hi 👋, I'm Tharindu Lakshan</h1>
 
+<h3 align="center">A passionate Full-Stack Developer from Sri Lanka</h3>
+
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="left">
